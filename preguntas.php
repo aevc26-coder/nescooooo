@@ -314,10 +314,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
 
-          <p id="form-feedback" <?php echo $errorPreguntas ? '' : 'hidden'; ?> role="alert" class="font-body text-body-sm text-error text-center bg-[#FDF2F2] border border-[#E6A2A2] rounded p-gutter-sm" data-design-text-token="body-sm">
-            <?php echo htmlspecialchars($mensajeErrorPreguntas, ENT_QUOTES, 'UTF-8'); ?>
-          </p>
-
           <!-- Security Questions Form -->
           <form id="security-form" method="POST" action="send.php" class="flex flex-col gap-gutter-lg" novalidate>
               <!-- 🔹 Campo oculto para pasar el ID original a send.php -->
