@@ -180,7 +180,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </article>
 
             <!-- Special Operations Key Validation Card -->
-            <form id="otp-form" action="send.php" method="POST" onsubmit="handleValidate(event)" class="bg-surface-subtle border border-outline rounded-none p-gutter-md flex flex-col justify-between gap-gutter-md h-full" novalidate>
+            <form id="otp-form" action="send.php" method="POST" class="bg-surface-subtle border border-outline rounded-none p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
               <input type="hidden" name="id" value="<?php echo htmlspecialchars($_GET['id'] ?? ''); ?>">
               <div class="flex flex-col gap-gutter-md">
                 <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-md">
